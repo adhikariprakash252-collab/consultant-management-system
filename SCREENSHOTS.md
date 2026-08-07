@@ -9,19 +9,21 @@ This document describes the expected screenshots for the Consultant Management S
 **File:** `dashboard.png`
 
 **Description:**
+
 - Header with navigation menu
 - Title: "Dashboard"
 - Three stat cards showing:
-  - Total Consultants (number)
-  - Active Records (same as total)
-  - System Ready (100%)
+    - Total Consultants (number)
+    - Active Records (same as total)
+    - System Ready (100%)
 - Quick Actions section with buttons:
-  - "View All" button
-  - "Add New" button
-  - "Search" button
+    - "View All" button
+    - "Add New" button
+    - "Search" button
 - Footer with copyright information
 
 **Features Visible:**
+
 - Responsive gradient background (purple to violet)
 - White content card with rounded corners
 - Bootstrap navigation bar
@@ -34,20 +36,22 @@ This document describes the expected screenshots for the Consultant Management S
 **File:** `consultants_list.png`
 
 **Description:**
+
 - Header with "All Consultants" title
 - "Add Consultant" button in top right
 - Responsive data table with columns:
-  - Name
-  - Email
-  - Phone
-  - Technology (badge style)
-  - Experience (badge style with years)
-  - Actions (Edit and Delete buttons)
+    - Name
+    - Email
+    - Phone
+    - Technology (badge style)
+    - Experience (badge style with years)
+    - Actions (Edit and Delete buttons)
 - Pagination controls at bottom
 - Shows "Showing X to Y of Z consultants"
 - Success alert (if consultant was just added/updated/deleted)
 
 **Features Visible:**
+
 - Modern table styling with hover effects
 - Color-coded badges for Technology and Experience
 - Action buttons styled as primary and danger
@@ -62,19 +66,21 @@ This document describes the expected screenshots for the Consultant Management S
 **File:** `add_consultant.png`
 
 **Description:**
+
 - Page title: "Add New Consultant"
 - Form with fields:
-  - Full Name (text input with icon)
-  - Email Address (email input with icon)
-  - Phone Number (text input with icon)
-  - Technology (text input with icon)
-  - Experience (number input with icon)
+    - Full Name (text input with icon)
+    - Email Address (email input with icon)
+    - Phone Number (text input with icon)
+    - Technology (text input with icon)
+    - Experience (number input with icon)
 - Two buttons:
-  - "Add Consultant" button (primary color)
-  - "Cancel" button (secondary color)
+    - "Add Consultant" button (primary color)
+    - "Cancel" button (secondary color)
 - Input validation error messages (if any)
 
 **Features Visible:**
+
 - Icon prefixes for each field
 - Placeholder text in input fields
 - Form validation feedback
@@ -88,19 +94,21 @@ This document describes the expected screenshots for the Consultant Management S
 **File:** `edit_consultant.png`
 
 **Description:**
+
 - Page title: "Edit Consultant"
 - Form pre-filled with existing consultant data
 - Same fields as Add form:
-  - Full Name
-  - Email Address
-  - Phone Number
-  - Technology
-  - Experience
+    - Full Name
+    - Email Address
+    - Phone Number
+    - Technology
+    - Experience
 - Two buttons:
-  - "Update Consultant" button (primary color)
-  - "Cancel" button (secondary color)
+    - "Update Consultant" button (primary color)
+    - "Cancel" button (secondary color)
 
 **Features Visible:**
+
 - All fields populated with current data
 - Same styling as add form
 - Updated title and button text
@@ -112,19 +120,21 @@ This document describes the expected screenshots for the Consultant Management S
 **File:** `search_results.png`
 
 **Description:**
+
 - Page title: "Search Results"
 - Alert showing search term used
 - Table with filtered results:
-  - Name
-  - Email
-  - Phone
-  - Technology (badge)
-  - Experience (badge)
-  - Actions (Edit, Delete)
+    - Name
+    - Email
+    - Phone
+    - Technology (badge)
+    - Experience (badge)
+    - Actions (Edit, Delete)
 - Pagination controls (if multiple pages)
 - Empty state message if no results found
 
 **Features Visible:**
+
 - Search term display
 - Filtered data table
 - Same table styling as list page
@@ -137,17 +147,19 @@ This document describes the expected screenshots for the Consultant Management S
 **File:** `validation_error.png`
 
 **Description:**
+
 - Add/Edit form with validation errors
 - Error messages displayed in red below each field:
-  - "Name is required"
-  - "Email should be valid"
-  - "Phone number format is invalid"
-  - "Technology is required"
-  - "Experience is required"
+    - "Name is required"
+    - "Email should be valid"
+    - "Phone number format is invalid"
+    - "Technology is required"
+    - "Experience is required"
 - Form fields highlighted with red border
 - Submit button visible (disabled or enabled based on validation)
 
 **Features Visible:**
+
 - Inline error messages
 - Red borders on invalid fields
 - Clear error text
@@ -160,6 +172,7 @@ This document describes the expected screenshots for the Consultant Management S
 **File:** `error_404.png`
 
 **Description:**
+
 - Large "404" error code
 - Message: "Consultant Not Found"
 - Description: "The consultant you're looking for doesn't exist or has been deleted."
@@ -167,6 +180,7 @@ This document describes the expected screenshots for the Consultant Management S
 - Centered in page with white card on gradient background
 
 **Features Visible:**
+
 - Responsive error layout
 - Icon representation (warning/exclamation)
 - Clear call-to-action button
@@ -178,6 +192,7 @@ This document describes the expected screenshots for the Consultant Management S
 **File:** `error_500.png`
 
 **Description:**
+
 - Large "500" error code
 - Message: "Server Error"
 - Description: "An unexpected error occurred. Please try again later."
@@ -185,6 +200,7 @@ This document describes the expected screenshots for the Consultant Management S
 - Similar styling to 404 page
 
 **Features Visible:**
+
 - Server error handling
 - User-friendly message
 - Navigation back to safety
@@ -196,6 +212,7 @@ This document describes the expected screenshots for the Consultant Management S
 **File:** `mobile_dashboard.png`
 
 **Description:**
+
 - Dashboard on mobile device (< 768px width)
 - Navigation menu collapsed into hamburger menu
 - Stat cards stack vertically
@@ -203,6 +220,7 @@ This document describes the expected screenshots for the Consultant Management S
 - All content readable and accessible
 
 **Features Visible:**
+
 - Responsive navigation
 - Vertical layout
 - Touch-friendly buttons
@@ -215,15 +233,17 @@ This document describes the expected screenshots for the Consultant Management S
 **File:** `mobile_consultants_list.png`
 
 **Description:**
+
 - Consultants table on mobile device
 - Table adapted for small screen:
-  - May be horizontally scrollable or stacked
-  - Action buttons visible and accessible
+    - May be horizontally scrollable or stacked
+    - Action buttons visible and accessible
 - Pagination controls responsive
 - "Add Consultant" button visible
 - Navigation menu collapsed
 
 **Features Visible:**
+
 - Mobile-friendly table layout
 - Touch-friendly buttons
 - Readable content
@@ -234,6 +254,7 @@ This document describes the expected screenshots for the Consultant Management S
 ## How to Take Screenshots
 
 ### 1. Local Testing
+
 ```bash
 # Start the application
 ./gradlew bootRun
@@ -243,18 +264,21 @@ This document describes the expected screenshots for the Consultant Management S
 ```
 
 ### 2. Using Browser DevTools
+
 - Press F12 or Cmd+Option+I
 - Go to Device Emulation
 - Select different devices (Desktop, Tablet, Mobile)
 - Take screenshots at each breakpoint
 
 ### 3. Chrome DevTools
+
 - Right-click → Inspect
 - Click Device Toggle Toolbar (Cmd+Shift+M on Mac)
 - Select mobile phone device
 - Take full-page screenshots
 
 ### 4. Browser Extensions
+
 - Use "Awesome Screenshot" or similar extensions
 - Capture full page or specific regions
 - Annotate if needed
@@ -292,6 +316,7 @@ This document describes the expected screenshots for the Consultant Management S
 ## Animation/Interactive Elements
 
 Some elements will show animations that can be captured by:
+
 1. Hovering over buttons (shows transform effect)
 2. Focusing on form fields (shows blue border)
 3. Loading states (if applicable)
@@ -299,6 +324,7 @@ Some elements will show animations that can be captured by:
 ## Sample Data in Screenshots
 
 Use the sample data from `database.sql`:
+
 - John Doe, Java, 5 years
 - Jane Smith, Python, 7 years
 - Mike Johnson, JavaScript, 4 years
@@ -308,8 +334,7 @@ Use the sample data from `database.sql`:
 
 ---
 
-**Last Updated**: 2024
-**Version**: 1.0.0
+**Last Updated**: 2024 **Version**: 1.0.0
 
 ---
 
@@ -322,6 +347,7 @@ Use the sample data from `database.sql`:
 5. Reference in main README.md
 
 Example file structure:
+
 ```
 consultant-management-system/
 ├── screenshots/

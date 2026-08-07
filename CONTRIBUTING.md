@@ -1,6 +1,7 @@
 # Contributing to Consultant Management System
 
-We welcome contributions to the Consultant Management System project! This document provides guidelines and instructions for contributing.
+We welcome contributions to the Consultant Management System project! This document provides guidelines and instructions
+for contributing.
 
 ## Code of Conduct
 
@@ -12,6 +13,7 @@ We welcome contributions to the Consultant Management System project! This docum
 ## How to Contribute
 
 ### 1. Fork the Repository
+
 ```bash
 # Fork on GitHub, then clone your fork
 git clone https://github.com/yourusername/consultant-management-system.git
@@ -19,6 +21,7 @@ cd consultant-management-system
 ```
 
 ### 2. Create a Feature Branch
+
 ```bash
 git checkout -b feature/AmazingFeature
 # or
@@ -26,29 +29,34 @@ git checkout -b bugfix/IssueFix
 ```
 
 ### 3. Make Your Changes
+
 - Follow the existing code style
 - Write clear, descriptive commit messages
 - Add tests for new features
 - Update documentation as needed
 
 ### 4. Commit Your Changes
+
 ```bash
 git add .
 git commit -m "Add AmazingFeature - Brief description"
 ```
 
 Follow commit message conventions:
+
 - Use present tense ("Add feature" not "Added feature")
 - Use imperative mood ("Move cursor to..." not "Moves cursor to...")
 - Limit first line to 72 characters
 - Reference issues when applicable
 
 ### 5. Push to Your Fork
+
 ```bash
 git push origin feature/AmazingFeature
 ```
 
 ### 6. Submit a Pull Request
+
 - Go to GitHub and create a Pull Request
 - Provide a clear title and description
 - Reference related issues
@@ -57,11 +65,13 @@ git push origin feature/AmazingFeature
 ## Development Setup
 
 ### Prerequisites
+
 - Java 17+
 - MySQL 8.0+
 - Gradle 8.0+
 
 ### Local Setup
+
 ```bash
 # Clone repository
 git clone https://github.com/yourusername/consultant-management-system.git
@@ -78,6 +88,7 @@ source database.sql
 ```
 
 ### Run Tests
+
 ```bash
 # All tests
 ./gradlew test
@@ -92,6 +103,7 @@ source database.sql
 ## Code Style Guidelines
 
 ### Java Conventions
+
 - Use 4 spaces for indentation (not tabs)
 - Follow Google Java Style Guide
 - Use meaningful variable names
@@ -99,12 +111,14 @@ source database.sql
 - Write comments for complex logic
 
 ### Naming Conventions
+
 - Classes: PascalCase (e.g., ConsultantService)
 - Methods: camelCase (e.g., getConsultantById)
 - Constants: UPPER_SNAKE_CASE (e.g., MAX_EXPERIENCE)
 - Variables: camelCase (e.g., consultantName)
 
 ### Example Code
+
 ```java
 // Good
 public ConsultantDTO getConsultantById(Long id) {
@@ -123,12 +137,14 @@ public ConsultantDTO get(Long id) {
 ## Testing Guidelines
 
 ### Unit Tests
+
 - Write tests for all business logic
 - Use meaningful test names: `testCreateConsultant_Success`, `testGetById_NotFound`
 - Mock external dependencies
 - Test both success and failure cases
 
 ### Test Example
+
 ```java
 @Test
 void testCreateConsultant_Success() {
@@ -187,21 +203,22 @@ Extract validation logic to separate method
    ```
 
 3. **No conflicts**
-   - Rebase with main branch if needed
+    - Rebase with main branch if needed
 
 4. **Clear description**
-   - Explain what and why
-   - Reference related issues
-   - Describe testing performed
+    - Explain what and why
+    - Reference related issues
+    - Describe testing performed
 
 5. **Code review**
-   - Respond to feedback
-   - Make requested changes
-   - Push updates to same branch
+    - Respond to feedback
+    - Make requested changes
+    - Push updates to same branch
 
 ## Issue Guidelines
 
 ### Reporting Bugs
+
 - Describe expected behavior
 - Describe actual behavior
 - Provide reproduction steps
@@ -209,12 +226,14 @@ Extract validation logic to separate method
 - Specify environment (OS, Java version, etc.)
 
 ### Suggesting Features
+
 - Explain the use case
 - Describe desired behavior
 - Provide examples if applicable
 - Consider impact on existing features
 
 ### Example Bug Report
+
 ```
 Title: Consultant email validation fails for subdomains
 
@@ -246,6 +265,7 @@ Environment:
 ## Release Process
 
 Versions follow Semantic Versioning (MAJOR.MINOR.PATCH):
+
 - MAJOR: Incompatible changes
 - MINOR: New backwards-compatible features
 - PATCH: Bug fixes

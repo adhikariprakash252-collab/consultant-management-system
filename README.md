@@ -1,16 +1,20 @@
 # Consultant Management System
 
 ## Overview
-A comprehensive Spring Boot web application for managing consultant information with full CRUD operations, advanced search capabilities, pagination, and REST APIs.
+
+A comprehensive Spring Boot web application for managing consultant information with full CRUD operations, advanced
+search capabilities, pagination, and REST APIs.
 
 ## ✨ Features
 
 ### Part A - Project Setup
+
 - ✅ Spring Boot 4.1.0 application
 - ✅ MySQL database integration
 - ✅ Gradle build system
 
 ### Part B - Consultant Management
+
 - ✅ Add consultants with validation (Name, Email, Phone, Technology, Experience)
 - ✅ Server-side validation with detailed error messages
 - ✅ Responsive consultant table with sorting
@@ -20,6 +24,7 @@ A comprehensive Spring Boot web application for managing consultant information 
 - ✅ Advanced pagination (10 items per page, customizable)
 
 ### Part C - User Interface
+
 - ✅ Modern dashboard with consultant statistics
 - ✅ Responsive design with Bootstrap 5
 - ✅ Navigation menu for easy access
@@ -27,6 +32,7 @@ A comprehensive Spring Boot web application for managing consultant information 
 - ✅ Error handling pages (404, 400, 500)
 
 ### Part D - Technical Implementation
+
 - ✅ Layered Architecture (Controller → Service → Repository → Entity)
 - ✅ Spring Data JPA for CRUD operations
 - ✅ MySQL connectivity with Hibernate
@@ -35,6 +41,7 @@ A comprehensive Spring Boot web application for managing consultant information 
 - ✅ DTO pattern for data transfer
 
 ### Bonus Features
+
 - ✅ REST APIs (Full CRUD + Search)
 - ✅ Pagination and Sorting
 - ✅ Unit Tests with Mockito
@@ -91,6 +98,7 @@ consultant-management-system/
 ## 🚀 Getting Started
 
 ### Prerequisites
+
 - Java 17 or higher
 - MySQL 8.0 or higher
 - Gradle 8.0 or higher
@@ -99,12 +107,14 @@ consultant-management-system/
 ### Installation
 
 #### 1. Clone the Repository
+
 ```bash
 git clone https://github.com/yourusername/consultant-management-system.git
 cd consultant-management-system
 ```
 
 #### 2. Database Setup
+
 ```bash
 # Login to MySQL
 mysql -u root -p
@@ -116,6 +126,7 @@ source database.sql;
 ```
 
 #### 3. Configure Application Properties
+
 Edit `src/main/resources/application.properties`:
 
 ```properties
@@ -126,6 +137,7 @@ spring.datasource.password=your_password
 ```
 
 #### 4. Build the Application
+
 ```bash
 # Using Gradle
 ./gradlew build
@@ -135,6 +147,7 @@ gradlew.bat build
 ```
 
 #### 5. Run the Application
+
 ```bash
 # Using Gradle
 ./gradlew bootRun
@@ -144,7 +157,9 @@ java -jar build/libs/consultant-management-system-0.0.1-SNAPSHOT.jar
 ```
 
 #### 6. Access the Application
+
 Open your browser and navigate to:
+
 ```
 http://localhost:8080
 ```
@@ -152,6 +167,7 @@ http://localhost:8080
 ## 📋 API Documentation
 
 ### Base URL
+
 ```
 http://localhost:8080/api/consultants
 ```
@@ -159,11 +175,13 @@ http://localhost:8080/api/consultants
 ### Endpoints
 
 #### 1. Get All Consultants (Paginated)
+
 ```
 GET /api/consultants?page=0&size=10&sortBy=id&direction=DESC
 ```
 
 **Response:**
+
 ```json
 {
   "content": [...],
@@ -176,11 +194,13 @@ GET /api/consultants?page=0&size=10&sortBy=id&direction=DESC
 ```
 
 #### 2. Get Consultant by ID
+
 ```
 GET /api/consultants/{id}
 ```
 
 **Response:**
+
 ```json
 {
   "id": 1,
@@ -195,6 +215,7 @@ GET /api/consultants/{id}
 ```
 
 #### 3. Create Consultant
+
 ```
 POST /api/consultants
 Content-Type: application/json
@@ -209,6 +230,7 @@ Content-Type: application/json
 ```
 
 #### 4. Update Consultant
+
 ```
 PUT /api/consultants/{id}
 Content-Type: application/json
@@ -223,21 +245,25 @@ Content-Type: application/json
 ```
 
 #### 5. Delete Consultant
+
 ```
 DELETE /api/consultants/{id}
 ```
 
 #### 6. Search Consultants
+
 ```
 GET /api/consultants/search?searchTerm=java&page=0&size=10
 ```
 
 #### 7. Get Total Count
+
 ```
 GET /api/consultants/count
 ```
 
 **Response:**
+
 ```json
 {
   "totalConsultants": 50
@@ -247,27 +273,32 @@ GET /api/consultants/count
 ## 🎨 Web Interface
 
 ### Dashboard (`/`)
+
 - Displays total consultant count
 - Shows quick statistics
 - Navigation to all features
 
 ### Consultants List (`/consultants`)
+
 - Table view of all consultants
 - Pagination controls
 - Edit and Delete buttons
 - Sortable columns (Name, Email, Technology, Experience)
 
 ### Add Consultant (`/consultants/add`)
+
 - Form to add new consultant
 - Server-side validation
 - Error messages displayed inline
 
 ### Edit Consultant (`/consultants/edit/{id}`)
+
 - Form to update existing consultant
 - Pre-filled with current data
 - Same validation as create
 
 ### Search (`/consultants/search`)
+
 - Search by Name, Technology, or Email
 - Results with pagination
 - Sort options
@@ -275,6 +306,7 @@ GET /api/consultants/count
 ## 🧪 Testing
 
 ### Run Unit Tests
+
 ```bash
 # Run all tests
 ./gradlew test
@@ -284,6 +316,7 @@ GET /api/consultants/count
 ```
 
 ### Test Coverage
+
 - ✅ Create Consultant (duplicate email validation)
 - ✅ Get Consultant by ID
 - ✅ Update Consultant
@@ -295,22 +328,24 @@ GET /api/consultants/count
 
 ### Consultant Fields
 
-| Field | Rules |
-|-------|-------|
-| Name | Required, 2-100 characters |
-| Email | Required, valid email format, unique |
-| Phone | Required, valid phone number format |
-| Technology | Required, 2-50 characters |
-| Experience | Required, 0-70 years, numeric |
+| Field      | Rules                                |
+|------------|--------------------------------------|
+| Name       | Required, 2-100 characters           |
+| Email      | Required, valid email format, unique |
+| Phone      | Required, valid phone number format  |
+| Technology | Required, 2-50 characters            |
+| Experience | Required, 0-70 years, numeric        |
 
 ## 🐳 Docker Support
 
 ### Build Docker Image
+
 ```bash
 docker build -t consultant-management-system .
 ```
 
 ### Run Docker Container
+
 ```bash
 docker run -p 8080:8080 \
   -e SPRING_DATASOURCE_URL=jdbc:mysql://host.docker.internal:3306/consultant_db \
@@ -333,6 +368,7 @@ docker run -p 8080:8080 \
 ## 📊 Database Schema
 
 ### Consultants Table
+
 ```sql
 CREATE TABLE consultants (
     id BIGINT AUTO_INCREMENT PRIMARY KEY,
@@ -352,6 +388,7 @@ CREATE TABLE consultants (
 ## 🛠️ Configuration
 
 ### application.properties
+
 ```properties
 # Server
 server.port=8080
@@ -373,6 +410,7 @@ spring.thymeleaf.cache=false
 ## 📱 Responsive Design
 
 The application is fully responsive and works on:
+
 - Desktop (1920px and above)
 - Tablet (768px to 1919px)
 - Mobile (below 768px)
@@ -388,11 +426,13 @@ The application is fully responsive and works on:
 ## 🐛 Error Handling
 
 ### Exception Handling
+
 - **ConsultantNotFoundException**: Thrown when consultant doesn't exist
 - **IllegalArgumentException**: Thrown for duplicate emails
 - **Global Exception Handler**: Catches and handles all exceptions gracefully
 
 ### Error Pages
+
 - **400**: Bad Request
 - **404**: Not Found
 - **500**: Server Error
@@ -422,6 +462,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## 👨‍💼 Author
 
 **Prakash**
+
 - Email: prakash@example.com
 - GitHub: [@yourusername](https://github.com/yourusername)
 
@@ -438,18 +479,23 @@ Contributions are welcome! Please follow these steps:
 ## ❓ FAQ
 
 ### Q: How do I reset the database?
+
 A: Run the `database.sql` script again, which will recreate all tables and insert sample data.
 
 ### Q: Can I change the port?
+
 A: Yes, edit `application.properties` and change `server.port=8080` to your desired port.
 
 ### Q: How do I enable SQL logging?
+
 A: Set `spring.jpa.show-sql=true` in `application.properties` (already enabled).
 
 ### Q: How do I run tests?
+
 A: Use `./gradlew test` to run all unit tests.
 
 ### Q: Is there a production build?
+
 A: Yes, run `./gradlew build -Pprod` for production-ready build.
 
 ## 📞 Support
@@ -470,5 +516,4 @@ For issues, questions, or suggestions, please open an issue on GitHub or contact
 
 ---
 
-**Last Updated**: 2024
-**Version**: 1.0.0
+**Last Updated**: 2024 **Version**: 1.0.0
