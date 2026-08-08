@@ -102,7 +102,7 @@ class ConsultantServiceTest {
     @Test
     void testUpdateConsultant_Success() {
         when(consultantRepository.findById(1L)).thenReturn(Optional.of(testConsultant));
-        when(consultantRepository.findByEmail("john@example.com")).thenReturn(Optional.of(testConsultant));
+        //when(consultantRepository.findByEmail("john@example.com")).thenReturn(Optional.of(testConsultant));
         when(consultantRepository.save(any(Consultant.class))).thenReturn(testConsultant);
 
         ConsultantDTO updatedDTO = ConsultantDTO.builder()
