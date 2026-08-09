@@ -164,6 +164,31 @@
                 width: 100%;
             }
         }
+
+
+
+        .search-section {
+            width: 700px;
+            margin-bottom: 25px;
+
+        }
+
+        /*.search-section form {*/
+        /*    width: 700px;*/
+        /*    opacity: 0.60;*/
+        /*}*/
+
+        .search-section .input-group {
+            width: 650px;
+            display: flex;
+            max-width: none;
+        }
+        .search-section input {
+            flex: 1;
+        }
+
+
+
     </style>
 </head>
 <body>
@@ -200,6 +225,7 @@
 
     <!-- Main Content -->
     <div class="container">
+
         <div class="main-content animate__animated animate__fadeInUp">
 
             <!-- Header -->
@@ -209,6 +235,24 @@
                     <i class="bi bi-plus"></i> Add Consultant
                 </a>
             </div>
+
+
+            <div class="search-section mb-4">
+                <form action="/consultants/search" method="get">
+                    <div class="input-group">
+                        <input type="text"
+                               name="searchTerm"
+                               class="form-control"
+                               placeholder="Search by name, email, or technology..."
+                               th:value="${searchTerm}">
+
+                        <button type="submit" class="btn btn-primary">
+                            <i class="bi bi-search"></i> Search
+                        </button>
+
+                    </div>
+                </form>
+                </div>
 
             <!-- Info Message -->
             <div th:if="${totalElements == 0}" class="alert alert-info">

@@ -211,6 +211,25 @@
                 width: 100%;
             }
         }
+        .search-section {
+            width: 700px;
+            margin-bottom: 25px;
+
+        }
+
+        /*.search-section form {*/
+        /*    width: 700px;*/
+        /*    opacity: 0.60;*/
+        /*}*/
+
+        .search-section .input-group {
+            width: 650px;
+            display: flex;
+            max-width: none;
+        }
+        .search-section input {
+            flex: 1;
+        }
     </style>
 </head>
 <body>
@@ -258,9 +277,26 @@
             </div>
 
             <!-- Search Info -->
-            <div class="alert alert-info">
-                Search term: <strong th:text="${searchTerm ?: 'None'}"></strong>
-            </div>
+
+
+            <div class="search-section mb-4">
+                <form action="/consultants/search" method="get">
+                    <div class="input-group">
+                        <input type="text"
+                               name="searchTerm"
+                               class="form-control"
+                               placeholder="Search by name, email, or technology..."
+                               th:value="${searchTerm}">
+
+                        <button type="submit" class="btn btn-primary">
+                            <i class="bi bi-search"></i> Search
+                        </button>
+
+                    </div>
+
+                </form>
+                </div>
+
 
             <!-- Info Message -->
             <div th:if="${totalElements == 0}" class="alert alert-warning">
@@ -331,8 +367,9 @@
             <div th:if="${totalElements > 0}" class="text-center mt-3 text-muted">
                 Showing <span th:text="${currentPage * 10 + 1}"></span> to <span th:text="${(currentPage + 1) * 10 > totalElements ? totalElements : (currentPage + 1) * 10}"></span> of <span th:text="${totalElements}"></span> consultants
             </div>
-        </div>
+        </div>>
     </div>
+
 
     <!-- Footer -->
     <footer class="footer animate__animated animate__fadeInUp">
